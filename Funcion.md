@@ -1,5 +1,9 @@
 # Funcionalidades y Escenarios de Prueba
 
+| Funcionalidad 1: [Nombre de la Funcionalidad] | Funcionalidad 2: [Nombre de la Funcionalidad] |
+|-----------------------------------------------|-----------------------------------------------|
+| **Autor:** [Nombre del Autor]                | **Autor:** [Nombre del Autor]                |
+
 | Escenario 1: [Descripción del Escenario 1]    | Escenario 1: [Descripción del Escenario 1]    |
 |-----------------------------------------------|-----------------------------------------------|
 | - Paso 1: [Acción a Realizar]                | - Paso 1: [Acción a Realizar]                |
