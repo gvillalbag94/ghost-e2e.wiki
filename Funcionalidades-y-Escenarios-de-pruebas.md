@@ -1,13 +1,18 @@
 # Funcionalidades y Escenarios de Prueba
 
-| Funcionalidad 1: [Nombre de la Funcionalidad] | Funcionalidad 2: [Nombre de la Funcionalidad] |
+| Funcionalidad 1: [Login] | Funcionalidad 2: [Pages] |
 |-----------------------------------------------|-----------------------------------------------|
 | **Autor:** [Nombre del Autor]                | **Autor:** [Nombre del Autor]                |
 
 
-| Funcionalidad 1: [Nombre de la Funcionalidad] | Funcionalidad 2: [Nombre de la Funcionalidad] |
+| Funcionalidad 3: [Members] | Funcionalidad 4: [Tags] |
 |-----------------------------------------------|-----------------------------------------------|
 | **Autor:** [Nombre del Autor]                | **Autor:** [Nombre del Autor]                |
+
+
+| Funcionalidad 5: [Posts] 
+|-----------------------------------------------|
+| **Autor:** [Nombre del Autor]                | 
 
 | Escenario 1: [Descripción del Escenario 1]    | Escenario 1: [Descripción del Escenario 1]    |
 |-----------------------------------------------|-----------------------------------------------|
