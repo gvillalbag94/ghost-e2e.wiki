@@ -11,7 +11,7 @@
 |--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
 |Given I navigate to Ghost Page            | Given I navigate to Ghost Page           | Given I navigate to Ghost Page           | Given I navigate to Ghost Page           | - Paso 1: [Acción a Realizar]             |
 |When I navigate to the draft section            | When I navigate to the published section            | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             |
-|Publish a Draft             | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Re1alizar]             |
+|Publish a Draft             | Unpublish a Post           | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Re1alizar]             |
 |Then The draft was published            | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             |
 |Logout            | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             |
 
