@@ -11,8 +11,8 @@
 |--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
 |Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login|
 |When I navigate to the draft section | When I navigate to the published section  | When I navigate to the draft section           | When I navigate to the scheduled section| When I navigate to the Published section           |
-|Publish a Draft             | Unpublish a Post           | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Re1alizar]             |
-|Then The draft was published            |Then The post was unpublished            | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             |
+|Publish a Draft             | Unpublish a Post           | List Registers          | List Registers            | List Registers  ]             |
+|Then The draft was published            |Then The post was unpublished            |Review List Registers             | Review List Registers             | Review List Registers            |
 |Logout            | Logout            | Logout           | Logout          | Logout          |
 
 
