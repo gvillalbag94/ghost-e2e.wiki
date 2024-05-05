@@ -7,7 +7,7 @@
 ## Escenarios de Prueba
 
 
-| Escenario 1: [Publish a draft] | Escenario 1: [UnPublist a post] | Escenario 1: [List Posts (Drafts)] | Escenario 1: [List Posts (Scheduled)] | Escenario 1: [List Posts (Published)] |
+| Escenario 1: [Publish a draft] | Escenario 2: [UnPublist a post] | Escenario 3: [List Posts (Drafts)] | Escenario 4: [List Posts (Scheduled)] | Escenario 5: [List Posts (Published)] |
 |--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
 |Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login|
 |When I navigate to the draft section | When I navigate to the published section  | When I navigate to the draft section           | When I navigate to the scheduled section| When I navigate to the Published section           |
