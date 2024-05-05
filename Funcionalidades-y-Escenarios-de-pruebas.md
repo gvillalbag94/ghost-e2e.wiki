@@ -1,6 +1,6 @@
 # Funcionalidades
 
-| Funcionalidad 1: [Login] | Funcionalidad 2: [Pages] | Funcionalidad 3: [Members] | Funcionalidad 4: [Tags] | Funcionalidad 5: [Posts] |
+| Funcionalidad 1: [Login] | Funcionalidad 2: [Pages] | Funcionalidad 3: Se evalúa la funcionalidad del módulo "Members", esto incluye la creación, edición, eliminación y listado de los Members en la aplicación, además de su busqueda y filtrado correctos a través de un buscador y una herramienta de filtro presente en la aplicación | Funcionalidad 4: [Tags] | Funcionalidad 5: [Posts] |
 |--------------------------|--------------------------|-----------------------------|--------------------------|--------------------------|
 |[Felipe Villalba] |[Felipe Villalba] |[Juan Esteban Herrera] |[Leonardo Cardenas] |[Víctor Duarte] |
 
