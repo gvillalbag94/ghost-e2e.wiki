@@ -9,7 +9,7 @@
 
 | Escenario 1: [Publish a draft] | Escenario 1: [UnPublist a post] | Escenario 1: [List Posts (Drafts)] | Escenario 1: [List Posts (Scheduled)] | Escenario 1: [List Posts (Published)] |
 |--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-|Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page |
+|Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login|
 |When I navigate to the draft section            | When I navigate to the published section            | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             |
 |Publish a Draft             | Unpublish a Post           | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Re1alizar]             |
 |Then The draft was published            |Then The post was unpublished            | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             |
