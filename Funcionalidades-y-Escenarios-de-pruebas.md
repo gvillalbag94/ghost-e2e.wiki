@@ -1,4 +1,4 @@
-# Funcionalidades y Escenarios de Prueba
+# Funcionalidades
 
 | Funcionalidad 1: [Login] | Funcionalidad 2: [Pages] | Funcionalidad 3: [Members] | Funcionalidad 4: [Tags] | Funcionalidad 5: [Posts] |
 |--------------------------|--------------------------|-----------------------------|--------------------------|--------------------------|
