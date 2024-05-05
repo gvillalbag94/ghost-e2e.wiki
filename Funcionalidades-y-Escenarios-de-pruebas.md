@@ -50,7 +50,7 @@
 
 1. **Fácil de usar:** Cypress tiene una sintaxis sencilla y una interfaz de usuario intuitiva que facilita la creación y ejecución de pruebas.
 2. **Amplio soporte:** Ofrece una amplia documentación, comunidad activa y numerosos recursos de aprendizaje, lo que facilita resolver problemas y obtener ayuda.
-3. **Rápido y confiable:** Cypress ejecuta pruebas en el mismo contexto que el navegador, lo que lo hace rápido y confiable. También ofrece herramientas de depuración útiles.
+3. **Rápido y confiable:** Cypress ejecuta pruebas en el mismo contexto que el navegador, lo que lo hace rápido y confiable. 
 4. **Automatización completa del frontend:** Permite realizar pruebas de extremo a extremo que cubren tanto el frontend como el backend de la aplicación web.
 5. **Captura de instantáneas:** Cypress captura instantáneas durante la ejecución de las pruebas, lo que facilita la identificación de problemas visuales.
 
@@ -60,7 +60,7 @@
 <summary>Contras</summary>
 
 1. **Limitado a Chrome:** Cypress está limitado a Chrome y Chromium, lo que puede ser problemático si se necesita probar en otros navegadores.
-2. **Problemas con aplicaciones complejas:** En algunas ocasiones, Cypress puede tener dificultades para manejar aplicaciones web muy complejas o que utilizan tecnologías específicas.
+2. **Problemas con aplicaciones complejas:** En algunas ocasiones, Cypress puede tener dificultades para manejar aplicaciones web compleja.
 3. **Requiere conocimiento de JavaScript:** Para aprovechar al máximo Cypress, se necesita un buen entendimiento de JavaScript, lo que puede ser una barrera para algunos usuarios.
 
 </details>
