@@ -43,4 +43,4 @@
 | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             |
 
 
-| ...                                        | ...      
+   
