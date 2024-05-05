@@ -61,7 +61,6 @@
 
 1. **Limitado a Chrome:** Cypress está limitado a Chrome y Chromium, lo que puede ser problemático si se necesita probar en otros navegadores.
 2. **Problemas con aplicaciones complejas:** En algunas ocasiones, Cypress puede tener dificultades para manejar aplicaciones web compleja.
-3. **Requiere conocimiento de JavaScript:** Para aprovechar al máximo Cypress, se necesita un buen entendimiento de JavaScript, lo que puede ser una barrera para algunos usuarios.
 
 </details>
 
