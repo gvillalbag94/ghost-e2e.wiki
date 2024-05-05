@@ -81,7 +81,7 @@
 <summary>Contras</summary>
 
 1. **Curva de aprendizaje:** Kraken puede tener una curva de aprendizaje más pronunciada debido a su flexibilidad y la variedad de opciones disponibles.
-2. **Documentación:** En comparación con herramientas más populares como Cypress, Kraken puede tener una comunidad y recursos de soporte más limitados.
+2. **Documentación:** En comparación con Cypress, Kraken puede tener una comunidad y recursos de soporte más limitados.
 
 </details>
 
