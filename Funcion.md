@@ -3,6 +3,9 @@
 | Funcionalidad 1: [Nombre de la Funcionalidad] | Funcionalidad 2: [Nombre de la Funcionalidad] |
 |-----------------------------------------------|-----------------------------------------------|
 | **Autor:** [Nombre del Autor]                | **Autor:** [Nombre del Autor]                |
+| Funcionalidad 3: [Nombre de la Funcionalidad] | Funcionalidad 4: [Nombre de la Funcionalidad] |
+|-----------------------------------------------|-----------------------------------------------|
+| **Autor:** [Nombre del Autor]                | **Autor:** [Nombre del Autor]                |
 
 | Escenario 1: [Descripción del Escenario 1]    | Escenario 1: [Descripción del Escenario 1]    |
 |-----------------------------------------------|-----------------------------------------------|
