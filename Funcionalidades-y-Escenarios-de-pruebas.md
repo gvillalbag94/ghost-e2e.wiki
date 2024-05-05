@@ -70,10 +70,9 @@
 <summary>Pros</summary>
 
 1. **Flexibilidad:** Kraken es una herramienta de prueba de extremo a extremo muy flexible que admite múltiples lenguajes y entornos de prueba.
-2. **Integración con Jira:** Kraken se integra fácilmente con Jira, lo que facilita la gestión de casos de prueba y seguimiento de errores.
-3. **Soporte para pruebas de regresión visual:** Kraken ofrece capacidades de pruebas de regresión visual que pueden ser útiles para garantizar la integridad visual de la aplicación.
-4. **Interfaz intuitiva:** Tiene una interfaz de usuario intuitiva que facilita la creación y ejecución de pruebas.
-5. **Compatibilidad con múltiples navegadores:** Kraken es compatible con varios navegadores, lo que permite probar la aplicación en diferentes entornos.
+2. **Soporte para pruebas de regresión visual:** Kraken ofrece capacidades de pruebas de regresión visual que pueden ser útiles para garantizar la integridad visual de la aplicación.
+3. **Interfaz intuitiva:** Tiene una interfaz de usuario intuitiva que facilita la creación y ejecución de pruebas.
+4. **Compatibilidad con múltiples navegadores:** Kraken es compatible con varios navegadores, lo que permite probar la aplicación en diferentes entornos.
 
 </details>
 
