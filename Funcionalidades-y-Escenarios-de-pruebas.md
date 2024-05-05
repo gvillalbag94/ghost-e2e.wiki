@@ -7,7 +7,7 @@
 ## Escenarios de Prueba
 
 
-| Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] |
+| Escenario 1: [Publish a draft] | Escenario 1: [UnPublist a post] | Escenario 1: [List Posts (Drafts)] | Escenario 1: [List Posts (Scheduled)] | Escenario 1: [List Posts (Published)] |
 |--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
 | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             |
 | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             |
