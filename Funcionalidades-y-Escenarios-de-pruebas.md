@@ -19,11 +19,12 @@
 
 | Escenario 6: Creación de un Member | Escenario 7: Edición de un member creado | Escenario 8: Eliminación de un member | Escenario 9: Filtrado para listar un member por tag | Escenario 10: Busqueda y eliminacion de un member |
 |--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-| - Paso 1: Given I navigate to Ghost Page and Login             | - Paso 1: Given I navigate to Ghost Page and Login             | - Paso 1: Given I navigate to Ghost Page and Login            | - Paso 1: Given I navigate to Ghost Page and Login            | - Paso 1: Given I navigate to Ghost Page and Login            |
-| - Paso 2: When I create a new member            | - Paso 2: When I create a new member                         | - Paso 2: When I create a new member             | - Paso 2: When I create a new member with the Tag  “label1”          | - Paso 2: When I create a new member            |
-| - Paso 3: When I log out  | - Paso 3: When I edit the name and email of the created member            | - Paso 3: When I delete the created member            | - Paso 3: When I click the Filter button in the members page             | - Paso 3: When I click on the search element in the members page             |
-| - Paso 4: When I log in and go to members           | - Paso 4: When I go to the dashboard and go back to members            | - Paso 4: When I go to the dashboard and go back to members             | - Paso 4: When I filter with the Tag  “label1”           | - Paso 4: When I type the name of the created member             |
-| - Paso 5: Then the new member is listed             | - Paso 5: Then the edited member is listed            | - Paso 5: Then the deleted member is not listed             | - Paso 5: Then the new member is listed            | - Paso 5: Then the member I searched is listed           |
+| Given I navigate to Ghost Page and Login             | Given I navigate to Ghost Page and Login             | Given I navigate to Ghost Page and Login            | Given I navigate to Ghost Page and Login            | Given I navigate to Ghost Page and Login            |
+| When I create a new member            | When I create a new member                         | When I create a new member             | When I create a new member with the Tag  “label1”          | When I create a new member            |
+| When I log out  | When I edit the name and email of the created member            | When I delete the created member            | When I click the Filter button in the members page             | When I click on the search element in the members page             |
+| When I log in and go to members           | When I go to the dashboard and go back to members            | When I go to the dashboard and go back to members             | When I filter with the Tag  “label1”           | When I type the name of the created member             |
+| Then the new member is listed             | Then the edited member is listed            | Then the deleted member is not listed             | Then the new member is listed            | Then the member I searched is listed           |
+
 
 
 | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] |
