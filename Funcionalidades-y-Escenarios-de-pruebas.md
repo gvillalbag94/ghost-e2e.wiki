@@ -50,43 +50,42 @@
 
 ## Resumen de pro y contras de las herramientas Cypress y Kraken 
 
-### Cypress:
-<details>
-<summary>Pros</summary>
+## Cypress:
+
+### Pros
 
 1. **Fácil de usar:** Cypress tiene una sintaxis sencilla y una interfaz de usuario intuitiva que facilita la creación y ejecución de pruebas.
 2. **Amplio soporte:** Ofrece una amplia documentación, comunidad activa y numerosos recursos de aprendizaje, lo que facilita resolver problemas y obtener ayuda.
 3. **Rápido y confiable:** Cypress ejecuta pruebas en el mismo contexto que el navegador, lo que lo hace rápido y confiable. 
 4. **Captura de instantáneas:** Cypress captura instantáneas durante la ejecución de las pruebas, lo que facilita la identificación de problemas visuales.
 
-</details>
 
-<details>
-<summary>Contras</summary>
+
+### Contras
 
 1. **Limitado a Chrome:** Cypress está limitado a Chrome y Chromium, lo que puede ser problemático si se necesita probar en otros navegadores.
 2. **Problemas con aplicaciones complejas:** En algunas ocasiones, Cypress puede tener dificultades para manejar aplicaciones web compleja.
 3. **Problemas con manejo de pop up's:** Durante la ejecución de las pruebas del flujo de TAGS del sistema GHOST se obvservo que al intentar cerrar el pop up la prueba falla porque Cypress permite esa interacción. A diferencia de la misma prueba ejecutada con KRAKEN donde la prueba finaliza correctamente y sin problema de manejo con los pop up's
 
-</details>
 
-### Kraken:
-<details>
-<summary>Pros</summary>
+
+## Kraken:
+
+### Pros
 
 1. **Flexibilidad:** Kraken es una herramienta de prueba de extremo a extremo muy flexible que admite múltiples lenguajes y entornos de prueba.
 2. **Soporte para pruebas de regresión visual:** Kraken ofrece capacidades de pruebas de regresión visual que pueden ser útiles para garantizar la integridad visual de la aplicación.
 3. **Interfaz intuitiva:** Tiene una interfaz de usuario intuitiva que facilita la creación y ejecución de pruebas.
 4. **Compatibilidad con múltiples navegadores:** Kraken es compatible con varios navegadores, lo que permite probar la aplicación en diferentes entornos.
 
-</details>
 
-<details>
-<summary>Contras</summary>
+
+
+### Contras
 
 1. **Curva de aprendizaje:** Kraken puede tener una curva de aprendizaje más pronunciada debido a su flexibilidad y la variedad de opciones disponibles.
 2. **Documentación:** En comparación con Cypress, Kraken puede tener una comunidad y recursos de soporte más limitados.
 
-</details>
+
 
    
