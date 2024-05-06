@@ -36,13 +36,13 @@
 | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             |
 
 
-| Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] |
-|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-| - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             |
-| - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             |
-| - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             |
-| - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             |
-| - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             |
+| Escenario 1: [Crear un nuevo tag publico]  | Escenario 2: [Editar tag publico] | Escenario 3: [Eliminar tag publico] | Escenario 4: [Crear un nuevo tag interno] | Escenario 5: [Editar tag interno] 	       |
+|--------------------------------------------|-----------------------------------|-------------------------------------|-------------------------------------------|-------------------------------------------|
+| - Paso 1: [Sign in]                        | - Paso 1: [Sign in]               | - Paso 1: [Sign in] 		       | - Paso 1: [Sign in]             	   | - Paso 1: [Sign in]             	       |
+| - Paso 2: [Navegar sobre el flujo de tags] | - Paso 2: [Crear un nuevo tag]    | - Paso 2: [Crear un nuevo tag]      | - Paso 2: [Navegar sobre el flujo de tags]| - Paso 2: [Crear un nuevo tag interno]    |
+| - Paso 3: [Crear un nuevo tag]             | - Paso 3: [Guardar cambios]       | - Paso 3: [Guardar cambios]         | - Paso 3: [Crear un nuevo tag interno]    | - Paso 3: [Guardar cambios]               |
+| - Paso 4: [Guardar cambios]                | - Paso 4: [Editar tag]            | - Paso 4: Eliminar tag]             | - Paso 4: [Guardar cambios]               | - Paso 4: [Editar tag]                    |
+| - Paso 5: [Confirmar creación]             | - Paso 5: [Confirmar cambios]     | - Paso 5: [Confirmar eliminación]   | - Paso 5: [Confirmar creación]            | - Paso 5: [Acción a eliminación]          |
 
 ## Resumen de pro y contras de las herramientas Cypress y Kraken 
 
