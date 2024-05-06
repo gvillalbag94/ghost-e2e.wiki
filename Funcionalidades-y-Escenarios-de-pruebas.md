@@ -1,10 +1,14 @@
 # Funcionalidades
 
 | Funcionalidad 1: [Login] | Autor: Felipe Villalba |
+|---------------------------|------------------------|
 | Funcionalidad 2: [Pages] | Autor: Felipe Villalba |
-| Funcionalidad 3: | Se evalúa la funcionalidad del módulo "Members", esto incluye la creación, edición, eliminación y listado de los Members en la aplicación, además de su búsqueda y filtrado correctos a través de un buscador y una herramienta de filtro presente en la aplicación | Autor: Juan Esteban Herrera |
-| Funcionalidad 4: [Tags] | Autor: Leonardo Cardenas |
-| Funcionalidad 5: [Posts] | Autor: Víctor Duarte |
+|---------------------------|------------------------|
+| Funcionalidad 3: Se evalúa la funcionalidad del módulo "Members", esto incluye la creación, edición, eliminación y listado de los Members en la aplicación, además de su búsqueda y filtrado correctos a través de un buscador y una herramienta de filtro presente en la aplicación | Autor: Juan Esteban Herrera |
+|---------------------------|------------------------|
+| Funcionalidad 4: [Tags]  | Autor: Leonardo Cardenas |
+|---------------------------|------------------------|
+| Funcionalidad 5: [Posts] | Autor: Víctor Duarte   |
 
 ## Escenarios de Prueba
 
