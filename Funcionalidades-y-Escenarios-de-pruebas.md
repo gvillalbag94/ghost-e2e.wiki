@@ -62,6 +62,7 @@
 
 1. **Limitado a Chrome:** Cypress está limitado a Chrome y Chromium, lo que puede ser problemático si se necesita probar en otros navegadores.
 2. **Problemas con aplicaciones complejas:** En algunas ocasiones, Cypress puede tener dificultades para manejar aplicaciones web compleja.
+3. **Problemas con manejo de pop up's:** Durante la ejecución de las pruebas del flujo de TAGS del sistema GHOST se obvservo que al intentar cerrar el pop up la prueba falla porque Cypress permite esa interacción. A diferencia de la misma prueba ejecutada con KRAKEN donde la prueba finaliza correctamente y sin problema de manejo con los pop up's
 
 </details>
 
