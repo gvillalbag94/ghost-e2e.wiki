@@ -31,13 +31,13 @@
 
 
 
-| Escenario 11: [Descripción del Escenario 1] | Escenario 12: [Descripción del Escenario 1] | Escenario 13: [Descripción del Escenario 1] | Escenario 14: [Descripción del Escenario 1] | Escenario 15: [Descripción del Escenario 1] |
+| Escenario 11: Crear y eliminar una pagina | Escenario 12: Crear Editar una pagina | Escenario 13: Crear Editar Eliminar una pagina | Escenario 14: Crear Editar Agregar un Tag Eliminar una pagina | Escenario 15: Iniciar session credenciales incorrectas, correctas y cerrar sesion |
 |--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-| - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             |
-| - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             |
-| - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             | - Paso 3: [Acción a Realizar]             |
-| - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             | - Paso 4: [Acción a Realizar]             |
-| - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             |
+| - Given I navigate to page and sign in             | - Given I navigate to page and sign in             | - Given I navigate to page and sign in            | - Given I navigate to page and sign in             | - Given I navigate to page and sign in with invalid credentials             |
+| - When I select go to the page form and create a new page             | - When I select go to the page form and create a new page             | - When I select go to the page form and create a new page             | - When I select go to the page form and create a new page             | - When I navigate to page and sign in with valid credentials              |
+| - When I confirm the publish page             | - When I confirm the publish page              | - When I confirm the publish page             | - When I confirm the publish page              | - When I navigate to page dashboard page             |
+| - When I deleted the page             | - When I edit the page             | - When I select the logout button           | - When I edit  and add a Tag in the page and delete              | - Paso 4: [Acción a Realizar]             |
+| - Then I check not exist the page             | - Then I check exist the page edited            | - Then I check not exist the page             | - Then I check not exist the page              | - Then I check navigate to sign in page             |
 
 
 | Escenario 16: [Crear un nuevo tag publico]  | Escenario 17: [Editar tag publico] | Escenario 18: [Eliminar tag publico] | Escenario 19: [Crear un nuevo tag interno] | Escenario 20: [Editar tag interno] |
