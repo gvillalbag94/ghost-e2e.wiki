@@ -36,13 +36,13 @@
 | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             |
 
 
-| Escenario 1: [Crear un nuevo tag publico]  | Escenario 2: [Editar tag publico] | Escenario 3: [Eliminar tag publico] | Escenario 4: [Crear un nuevo tag interno] | Escenario 5: [Editar tag interno] 	       |
-|--------------------------------------------|-----------------------------------|-------------------------------------|-------------------------------------------|-------------------------------------------|
-| - Paso 1: [Sign in]                        | - Paso 1: [Sign in]               | - Paso 1: [Sign in] 		       | - Paso 1: [Sign in]             	   | - Paso 1: [Sign in]             	       |
-| - Paso 2: [Navegar sobre el flujo de tags] | - Paso 2: [Crear un nuevo tag]    | - Paso 2: [Crear un nuevo tag]      | - Paso 2: [Navegar sobre el flujo de tags]| - Paso 2: [Crear un nuevo tag interno]    |
-| - Paso 3: [Crear un nuevo tag]             | - Paso 3: [Guardar cambios]       | - Paso 3: [Guardar cambios]         | - Paso 3: [Crear un nuevo tag interno]    | - Paso 3: [Guardar cambios]               |
-| - Paso 4: [Guardar cambios]                | - Paso 4: [Editar tag]            | - Paso 4: Eliminar tag]             | - Paso 4: [Guardar cambios]               | - Paso 4: [Editar tag]                    |
-| - Paso 5: [Confirmar creación]             | - Paso 5: [Confirmar cambios]     | - Paso 5: [Confirmar eliminación]   | - Paso 5: [Confirmar creación]            | - Paso 5: [Acción a eliminación]          |
+| Escenario 1: [Crear un nuevo tag publico]  | Escenario 2: [Editar tag publico] | Escenario 3: [Eliminar tag publico] | Escenario 4: [Crear un nuevo tag interno] | Escenario 5: [Editar tag interno] |
+|--------------------------------------------|-----------------------------------|-------------------------------------|-------------------------------------------|-----------------------------------|
+| Sign in                                    | Sign in                           | Sign in 		               | Sign in             	                   | Sign in         	               |
+| Navegar sobre el flujo de tags             | Crear un nuevo tag                | Crear un nuevo tag                  | Navegar sobre el flujo de tags            | Crear un nuevo tag interno        |
+| Crear un nuevo tag                         | Guardar cambios                   | Guardar cambios                     | Crear un nuevo tag interno                | Guardar cambios                   |
+| Guardar cambios                            | Editar tag                        | Eliminar tag                        | Guardar cambios                           | Editar tag                        |
+| Confirmar creación                         | Confirmar cambios                 | Confirmar eliminación               | Confirmar creación                        | Acción a eliminación              |
 
 ## Resumen de pro y contras de las herramientas Cypress y Kraken 
 
