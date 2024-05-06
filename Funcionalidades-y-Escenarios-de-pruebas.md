@@ -51,8 +51,7 @@
 1. **Fácil de usar:** Cypress tiene una sintaxis sencilla y una interfaz de usuario intuitiva que facilita la creación y ejecución de pruebas.
 2. **Amplio soporte:** Ofrece una amplia documentación, comunidad activa y numerosos recursos de aprendizaje, lo que facilita resolver problemas y obtener ayuda.
 3. **Rápido y confiable:** Cypress ejecuta pruebas en el mismo contexto que el navegador, lo que lo hace rápido y confiable. 
-4. **Automatización completa del frontend:** Permite realizar pruebas de extremo a extremo que cubren tanto el frontend como el backend de la aplicación web.
-5. **Captura de instantáneas:** Cypress captura instantáneas durante la ejecución de las pruebas, lo que facilita la identificación de problemas visuales.
+4. **Captura de instantáneas:** Cypress captura instantáneas durante la ejecución de las pruebas, lo que facilita la identificación de problemas visuales.
 
 </details>
 
