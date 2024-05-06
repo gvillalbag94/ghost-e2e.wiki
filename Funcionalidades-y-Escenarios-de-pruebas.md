@@ -31,7 +31,7 @@
 
 
 
-| Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] | Escenario 1: [Descripción del Escenario 1] |
+| Escenario 11: [Descripción del Escenario 1] | Escenario 12: [Descripción del Escenario 1] | Escenario 13: [Descripción del Escenario 1] | Escenario 14: [Descripción del Escenario 1] | Escenario 15: [Descripción del Escenario 1] |
 |--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
 | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             | - Paso 1: [Acción a Realizar]             |
 | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             | - Paso 2: [Acción a Realizar]             |
@@ -40,7 +40,7 @@
 | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             | - Paso 5: [Acción a Realizar]             |
 
 
-| Escenario 1: [Crear un nuevo tag publico]  | Escenario 2: [Editar tag publico] | Escenario 3: [Eliminar tag publico] | Escenario 4: [Crear un nuevo tag interno] | Escenario 5: [Editar tag interno] |
+| Escenario 16: [Crear un nuevo tag publico]  | Escenario 17: [Editar tag publico] | Escenario 18: [Eliminar tag publico] | Escenario 19: [Crear un nuevo tag interno] | Escenario 20: [Editar tag interno] |
 |--------------------------------------------|-----------------------------------|-------------------------------------|-------------------------------------------|-----------------------------------|
 | Sign in                                    | Sign in                           | Sign in 		               | Sign in             	                   | Sign in         	               |
 | Navegar sobre el flujo de tags             | Crear un nuevo tag                | Crear un nuevo tag                  | Navegar sobre el flujo de tags            | Crear un nuevo tag interno        |
