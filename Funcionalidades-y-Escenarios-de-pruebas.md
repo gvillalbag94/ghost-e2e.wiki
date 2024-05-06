@@ -1,14 +1,12 @@
 # Funcionalidades
 
-| Funcionalidad 1: [Login] | Autor: Felipe Villalba |
-|---------------------------|------------------------|
-| Funcionalidad 2: [Pages] | Autor: Felipe Villalba |
-|---------------------------|------------------------|
-| Funcionalidad 3: Se evalúa la funcionalidad del módulo "Members", esto incluye la creación, edición, eliminación y listado de los Members en la aplicación, además de su búsqueda y filtrado correctos a través de un buscador y una herramienta de filtro presente en la aplicación | Autor: Juan Esteban Herrera |
-|---------------------------|------------------------|
-| Funcionalidad 4: [Tags]  | Autor: Leonardo Cardenas |
-|---------------------------|------------------------|
-| Funcionalidad 5: [Posts] | Autor: Víctor Duarte   |
+| Funcionalidad  | Descripción                                                                                                                                          | Autor                |
+|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
+| Login          | Esta funcionalidad permite a los usuarios iniciar sesión en la aplicación.                                                                           | Felipe Villalba      |
+| Pages          | Esta funcionalidad permite la gestión de páginas en la aplicación.                                                                                    | Felipe Villalba      |
+| Members        | Se evalúa la funcionalidad del módulo "Members", incluyendo creación, edición, eliminación y listado, así como búsqueda y filtrado de miembros.    | Juan Esteban Herrera |
+| Tags           | Esta funcionalidad permite la gestión de etiquetas en la aplicación.                                                                                   | Leonardo Cardenas    |
+| Posts          | Esta funcionalidad permite la creación, edición y gestión de publicaciones en la aplicación.                                                         | Víctor Duarte        |
 
 ## Escenarios de Prueba
 
