@@ -11,13 +11,14 @@
 ## Escenarios de Prueba
 
 
-| Escenario 1: [Publish a draft] | Escenario 2: [UnPublist a post] | Escenario 3: [Create Posts (Drafts)] | Escenario 4: [List Posts (Scheduled)] | Escenario 5: [List Posts (Published)] |
-|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-|Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login | Given I navigate to Ghost Page Login|
-|When I navigate to the draft section | When I navigate to the published section  | When I navigate to the draft section           | When I navigate to the scheduled section| When I navigate to the Published section           |
-|Publish a Draft             | Unpublish a Post           | Create Draft         | List Registers            | List Registers             |
-|Then The draft was published            |Then The post was unpublished            |Then Draft was created             |Then Validate List Registers             |Then Validate List Registers            |
-|Logout            | Logout            | Logout           | Logout          | Logout          |
+
+| Escenario 1: [Publish a draft] 	| Escenario 2: [UnPublist a post] 		| Escenario 3: [Create Posts (Drafts)] 	| Escenario 4: [Crear un nuevo tag publico] 	| Escenario 5: [Eliminar tag publico]	|
+|--------------------------------------	|-----------------------------------------------|---------------------------------------|-----------------------------------------------|---------------------------------------|
+|Given I navigate to Ghost Page Login 	| Given I navigate to Ghost Page Login 		| Given I navigate to Ghost Page Login 	| Given I Sign in 				| Given I Sign in			|
+|When I navigate to the draft section 	| When I navigate to the published section  	| When I navigate to the draft section 	| And I navegate into the tags section		| And I crate a new tag      		|
+|Publish a Draft             		| Unpublish a Post           			| Create Draft         			| When I crate a new tag            		| And I save changes             	|
+|Then The draft was published           | Then The post was unpublished            	| Then Draft was created             	| And I save changes             		| When I delete tag            		|
+|Logout            			| Logout            				| Logout           			| Then I confirm the action          		| Then I confirm the action 		|
 
 
 
