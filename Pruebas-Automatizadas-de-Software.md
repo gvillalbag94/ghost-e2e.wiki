@@ -1,4 +1,3 @@
-# Pruebas Automatizadas de Software
 
 | Título del Enlace | Enlace |
 |-------------------|--------|
