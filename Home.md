@@ -1,6 +1,4 @@
-# Pruebas Automatizadas de Software
-
-¡Bienvenido a nuestra wiki!.
+Pruebas Automatizadas de Software
 
 ## Enlaces
 
