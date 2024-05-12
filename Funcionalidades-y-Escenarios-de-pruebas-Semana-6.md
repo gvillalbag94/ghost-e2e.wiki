@@ -30,44 +30,34 @@
 | Then the new member is listed             | Then the edited member is listed            | Then the deleted member is not listed             | Then the new member is listed            | Then the member I searched is listed           |
 
 
-## Resumen de pro y contras de las herramientas Cypress y Kraken 
 
-## Cypress:
+## Resumen de pro y contras de las herramientas ResembleJS y BackstopJS
+
+## ResembleJS:
 
 ### Pros
 
-1. **Fácil de usar:** Cypress tiene una sintaxis sencilla y una interfaz de usuario intuitiva que facilita la creación y ejecución de pruebas.
-2. **Amplio soporte:** Ofrece una amplia documentación, comunidad activa y numerosos recursos de aprendizaje, lo que facilita resolver problemas y obtener ayuda.
-3. **Rápido y confiable:** Cypress ejecuta pruebas en el mismo contexto que el navegador, lo que lo hace rápido y confiable. 
-4. **Captura de instantáneas:** Cypress captura instantáneas durante la ejecución de las pruebas, lo que facilita la identificación de problemas visuales.
+1. **Fácil de usar:** ResembleJS es relativamente sencillo de implementar y usar lo que lo hace una solucion rapida para proyectos pequeños
+2. **Documentación completa:** Ofrece una amplia documentación, lo que facilita resolver problemas y obtener ayuda.
+3. **Informes detallados:** Genera informes que resaltan las discrepancias entre las imágenes.
 
 
 
 ### Contras
 
-1. **Limitado a Chrome:** Cypress está limitado a Chrome y Chromium, lo que puede ser problemático si se necesita probar en otros navegadores.
-2. **Problemas con aplicaciones complejas:** En algunas ocasiones, Cypress puede tener dificultades para manejar aplicaciones web compleja.
-3. **Problemas con manejo de pop up's:** Durante la ejecución de las pruebas del flujo de TAGS del sistema GHOST se obvservo que al intentar cerrar el pop up la prueba falla porque Cypress permite esa interacción. A diferencia de la misma prueba ejecutada con KRAKEN donde la prueba finaliza correctamente y sin problema de manejo con los pop up's
+1. **Escalabilidad:** No es recomendable usar en proyectos grandes que requieran un gran cantidad de pruebas automatizadas
+2. **Porcentaje de fiabilidad:** El reporte ha pesar de ser detallado, deja a la intepretacion del Analista de pruebas confirmar si es o no una incidencia. 
 
 
 
-## Kraken:
+## BackstopJS:
 
 ### Pros
 
-1. **Flexibilidad:** Kraken es una herramienta de prueba de extremo a extremo muy flexible que admite múltiples lenguajes y entornos de prueba.
-2. **Soporte para pruebas de regresión visual:** Kraken ofrece capacidades de pruebas de regresión visual que pueden ser útiles para garantizar la integridad visual de la aplicación.
-3. **Interfaz intuitiva:** Tiene una interfaz de usuario intuitiva que facilita la creación y ejecución de pruebas.
-4. **Compatibilidad con múltiples navegadores:** Kraken es compatible con varios navegadores, lo que permite probar la aplicación en diferentes entornos.
+1. **Informes detallados:** Genera informes que resaltan las discrepancias entre las imágenes y ademas los reportes con mas interactuables.
 
 
 
 
 ### Contras
-
-1. **Curva de aprendizaje:** Kraken puede tener una curva de aprendizaje más pronunciada debido a su flexibilidad y la variedad de opciones disponibles.
-2. **Documentación:** En comparación con Cypress, Kraken puede tener una comunidad y recursos de soporte más limitados.
-
-
-
-   
+1. **Configuración manual:** Requiere scripts manuales para capturar capturas de pantalla, comparar imágenes y generar informes.
