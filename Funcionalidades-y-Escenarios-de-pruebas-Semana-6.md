@@ -55,6 +55,7 @@
 ### Pros
 
 1. **Informes detallados:** Genera informes que resaltan las discrepancias entre las imágenes y ademas los reportes con mas interactuables.
+2. **Umbral de acierto:** Permite establecer un umbral de acierto, que establece si una prueba pasa o falla según el porcentaje de similitud hallado de las imágenes
 
 
 
