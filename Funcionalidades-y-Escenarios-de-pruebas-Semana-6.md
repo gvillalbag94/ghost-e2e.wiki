@@ -30,24 +30,6 @@
 | Then the new member is listed             | Then the edited member is listed            | Then the deleted member is not listed             | Then the new member is listed            | Then the member I searched is listed           |
 
 
-
-| Escenario 11: Crear y eliminar una pagina | Escenario 12: Crear Editar una pagina | Escenario 13: Crear Editar Eliminar una pagina | Escenario 14: Crear Editar Agregar un Tag Eliminar una pagina | Escenario 15: Iniciar session credenciales incorrectas, correctas y cerrar sesion |
-|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-| - Given I navigate to page and sign in             | - Given I navigate to page and sign in             | - Given I navigate to page and sign in            | - Given I navigate to page and sign in             | - Given I navigate to page and sign in with invalid credentials             |
-| - When I select go to the page form and create a new page             | - When I select go to the page form and create a new page             | - When I select go to the page form and create a new page             | - When I select go to the page form and create a new page             | - When I navigate to page and sign in with valid credentials              |
-| - When I confirm the publish page             | - When I confirm the publish page              | - When I confirm the publish page             | - When I confirm the publish page              | - When I navigate to page dashboard page             |
-| - When I deleted the page             | - When I edit the page             | - When I select the logout button           | - When I edit  and add a Tag in the page and delete              | - Paso 4: [Acción a Realizar]             |
-| - Then I check not exist the page             | - Then I check exist the page edited            | - Then I check not exist the page             | - Then I check not exist the page              | - Then I check navigate to sign in page             |
-
-
-| Escenario 16: [Crear un nuevo tag publico]  | Escenario 17: [Editar tag publico] | Escenario 18: [Eliminar tag publico] | Escenario 19: [Crear un nuevo tag interno] | Escenario 20: [Editar tag interno] |
-|--------------------------------------------|-----------------------------------|-------------------------------------|-------------------------------------------|-----------------------------------|
-| Sign in                                    | Sign in                           | Sign in 		               | Sign in             	                   | Sign in         	               |
-| Navegar sobre el flujo de tags             | Crear un nuevo tag                | Crear un nuevo tag                  | Navegar sobre el flujo de tags            | Crear un nuevo tag interno        |
-| Crear un nuevo tag                         | Guardar cambios                   | Guardar cambios                     | Crear un nuevo tag interno                | Guardar cambios                   |
-| Guardar cambios                            | Editar tag                        | Eliminar tag                        | Guardar cambios                           | Editar tag                        |
-| Confirmar creación                         | Confirmar cambios                 | Confirmar eliminación               | Confirmar creación                        | Acción a eliminación              |
-
 ## Resumen de pro y contras de las herramientas Cypress y Kraken 
 
 ## Cypress:
