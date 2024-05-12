@@ -62,3 +62,4 @@
 
 ### Contras
 1. **Configuración manual:** Requiere scripts manuales para capturar capturas de pantalla, comparar imágenes y generar informes.
+2. **Rendimiento:** La ejecución de las pruebas utilizan una mayor cantidad de recursos computacionales, lo cual lleva a un mayor tiempo de ejecución.
